@@ -1,0 +1,15 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.run.xml
+*.toc
+*.bbl-SAVE-ERROR
+
+# Output PDF (Quellcode-Repo)
+book.pdf
+Buch_Maurice_für_Claude.pdf
